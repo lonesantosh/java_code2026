@@ -9,6 +9,7 @@ public class EvenOdd {
             if (num%2==0)
                 System.out.print(num+" ");
           }
+
         System.out.println();
 
         for (int num:arr){
