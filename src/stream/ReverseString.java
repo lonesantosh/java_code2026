@@ -1,6 +1,5 @@
-package collections;
+package stream;
 
-import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
 public class ReverseString {

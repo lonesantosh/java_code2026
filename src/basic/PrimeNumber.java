@@ -18,7 +18,6 @@ public class PrimeNumber {
                 }
             }
         }
-
         if (isPrime) {
             System.out.println("Prime Number");
         } else {
