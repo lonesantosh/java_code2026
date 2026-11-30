@@ -1,10 +1,10 @@
-package basic;
+package interview;
 
 public class DecimalToBinary {
 
     static void main(String[] args) {
 
-        int num=10;
+        int num=11;
         int original=num;
 
         String binary="";
