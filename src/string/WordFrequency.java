@@ -3,7 +3,7 @@ package string;
 import java.util.HashMap;
 import java.util.Map;
 
-public class DuplicateWords {
+public class WordFrequency {
     static void main(String[] args) {
         String str = "Java is good and Java is powerful";
         String words[]=str.toLowerCase().split(" ");
