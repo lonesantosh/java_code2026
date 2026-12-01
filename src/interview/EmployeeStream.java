@@ -18,7 +18,7 @@ public class EmployeeStream {
                 new Employee(3, "Ravi", "IT", 5000, LocalDate.of(1997, 5, 15)),
                 new Employee(4, "Omkar", "BPO", 3500, LocalDate.of(1998, 11, 10)),
                 new Employee(5, "Rahul", "Sales", 8500, LocalDate.of(1991, 4, 25)),
-                new Employee(6, "Digambar", "BPO", 7500, LocalDate.of(1960, 1, 5)),
+                new Employee(6, "Atish", "BPO", 7500, LocalDate.of(2020, 1, 5)),
                 new Employee(7, "Suhas", "IT", 4000, LocalDate.of(2020, 8, 18)),
                 new Employee(8, "Aryan", "QA", 5500, LocalDate.of(2013, 6, 7)),
                 new Employee(9, "Dipak", "HR", 8000, LocalDate.of(1997, 12, 8))
@@ -213,5 +213,31 @@ Map<String,Optional<Integer>> secondHighSalOfDept=emp.stream()
                 .sorted(Comparator.comparingInt(Employee::salary).reversed())
                 .limit(3)
                 .forEach(System.out::println);
+// Get emp whose DOB is greater than 1995 and dept=IT
+        System.out.println("Get emp whose DOB is greater than 2020 and dept=IT");
+        List<Employee> dobAndDept = emp.stream()
+                .filter(e -> e.dob().isAfter(LocalDate.of(1995, 12, 31)))
+                .filter(e -> e.dept().equals("IT"))
+                .toList();
+        dobAndDept.forEach(System.out::println);
+
+// Group emp by name
+        System.out.println("Group emp by name");
+        Map<String, List<Employee>> groupByNames = emp.stream()
+                .collect(Collectors.groupingBy(Employee::name));
+
+        groupByNames.forEach((name, empList) ->
+                System.out.println(name + " = " + empList));
+
+//Increase salary  by 3000 of BPO dept
+        System.out.println("Increase salary  by 3000 of BPO dept");
+        List<Employee> updatedSalary = emp.stream()
+                .map(e -> e.dept().equals("BPO")
+                        ? new Employee(e.id(), e.name(), e.dept(),
+                        e.salary() + 3000, e.dob())
+                        : e)
+                .toList();
+
+        updatedSalary.forEach(System.out::println);
     }
 }
