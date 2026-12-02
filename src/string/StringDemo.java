@@ -2,7 +2,7 @@ package string;
 
 public class StringDemo {
     static void main(String[] args) {
-/*
+
         System.out.println('R'+'a'+'v'+'i'); //sum of ascii value that is 402
         System.out.println("R"+"a"+"v"+"i"); //Ravi
 
@@ -34,16 +34,19 @@ public class StringDemo {
         System.out.println(s2==s3);//false
         System.out.println(s3==s4);//false
 
- */
         String t="Hello";
         t="World";
         System.out.println(t);//World
 
-        String p1="Lone";
-        StringBuilder p2=new StringBuilder("Lone");
-        //System.out.println(p1==p2);//Compilation error we cannot compare == with StringBuilder
-        System.out.println(p1.equals(p2));// false
-        System.out.println(p1.equals(p2.toString()));// true it checks content
+        String h1="Lone";
+        StringBuilder h2=new StringBuilder("Lone");
+        //System.out.println(h1==h2);//Compilation error we cannot compare == with StringBuilder
+        System.out.println(h1.equals(h2));// false
+        System.out.println(h1.equals(h2.toString()));// true it checks content
+
+        char ch1[]= {'A','B','C'};
+        String str=new String(ch1);
+        System.out.println(str);
 
         String name="Santosh";
         char ch[]=name.toCharArray();
