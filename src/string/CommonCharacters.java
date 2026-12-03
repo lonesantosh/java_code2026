@@ -8,7 +8,7 @@ public class CommonCharacters  {
     static void main(String[] args) {
 
         String str1 = "Welcome in java world";
-        String str2 = "java";
+        String str2 = "Java";
 
         Set<Character> set= new HashSet<>();
         for (char ch: str1.toCharArray()){
