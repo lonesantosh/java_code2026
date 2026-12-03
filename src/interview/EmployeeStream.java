@@ -6,16 +6,16 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 
 public class EmployeeStream {
-    record Employee(int id,
-                    String name,
-                    String dept,
-                    int salary,
-                    LocalDate dob){}
+    public record Employee(int id,
+                           String name,
+                           String dept,
+                           int salary,
+                           LocalDate dob){}
     static void main(String[] args) {
         List<Employee> emp = Arrays.asList(
-                new Employee(1, "Santosh", "IT", 6500, LocalDate.of(1997, 3, 18)),
+                new Employee(1, "Santosh", "IT", 9500, LocalDate.of(1997, 3, 18)),
                 new Employee(2, "Atish", "HR", 5500, LocalDate.of(2020, 2, 20)),
-                new Employee(3, "Ravi", "IT", 5000, LocalDate.of(1997, 5, 15)),
+                new Employee(3, "Ravi", "IT", 7500, LocalDate.of(1997, 5, 15)),
                 new Employee(4, "Omkar", "BPO", 3500, LocalDate.of(1998, 11, 10)),
                 new Employee(5, "Rahul", "Sales", 8500, LocalDate.of(1991, 4, 25)),
                 new Employee(6, "Atish", "BPO", 7500, LocalDate.of(2020, 1, 5)),
@@ -237,7 +237,18 @@ Map<String,Optional<Integer>> secondHighSalOfDept=emp.stream()
                         e.salary() + 3000, e.dob())
                         : e)
                 .toList();
-
         updatedSalary.forEach(System.out::println);
+
+// Filter employees by IT dept and salary is above 5000 then sort them by salary desc and convert names into uppercase
+System.out.println("Filter emp by IT dep and salary is above 5000 and sort them by salary desc and convert names into uppercase");
+
+List<String> above5k_IT=emp.stream()
+        .filter(e-> e.dept.equals("IT"))
+        .filter(e-> e.salary()>5000)
+        .sorted((e1,e2)-> e2.salary()-e1.salary())
+        .map(e-> e.name.toUpperCase())
+        .toList();
+        System.out.println(above5k_IT);
+
     }
 }

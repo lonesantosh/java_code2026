@@ -9,7 +9,7 @@ public class ReverseStringUsingRecursion {
     }
 
     static void main() {
-        String str="Lone Santosh Nanded Maharashtra";
+        String str="Lone Santosh Nanded";
         System.out.println(reverse(str));
     }
 
