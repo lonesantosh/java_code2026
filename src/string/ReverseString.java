@@ -3,7 +3,8 @@ package string;
 public class ReverseString {
 
     static void main() {
-        String str="Lone Santosh";
+// All approach reverse string from Right to left with all words
+        String str="Lone Santosh Hello"; //olleH hsotnaS enoL
         String reverse= new StringBuilder(str)
                 .reverse().toString();
         System.out.println(reverse);

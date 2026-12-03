@@ -2,7 +2,7 @@ package string;
 
 public class ReverseStringUsingSB {
     static void main() {
-        String str="Hello world";
+        String str="Lone  Hello world Santosh";
 
         StringBuilder res= new StringBuilder();
 

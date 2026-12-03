@@ -3,7 +3,7 @@ package string;
 public class ReverseStringUsingArray {
     static void main() {
 
-        String str="Hello Java";
+        String str="Welcome in Java Santosh";
         char[] chars=str.toCharArray();
 
         int left=0;
