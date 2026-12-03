@@ -1,6 +1,6 @@
 package string;
 
-public class FIndCharAtPosition {
+public class FindCharAtPosition {
     static void main(String[] args) {
 
         String str = "Welcome in Java";
