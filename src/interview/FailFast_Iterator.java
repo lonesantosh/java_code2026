@@ -7,28 +7,19 @@ import java.util.List;
 
 public class FailFast_Iterator {
     static void main(String[] args) {
-        List<Integer> list = new ArrayList<>(Arrays.asList(10, 20, 30, 40));
-        Iterator<Integer> it = list.iterator();
-//It remove 10,20 but when it reach to 30 it throws UnsupportedOperationException
-       while (it.hasNext()) {
-            Integer num = it.next();
-            if (num == 30) {
-                list.remove(num);
-            }
-            System.out.println(num);
-        }
-        System.out.println(list);
+        List<Integer> list = new ArrayList<>();
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
 
-       /* System.out.println("Correct way to resolve it ");
-        while (it.hasNext()) {
-            Integer num = it.next();
-            if (num == 30) {
-                it.remove();
+        Iterator<Integer> itr = list.iterator();
+        while (itr.hasNext()) {
+            Integer value = itr.next();
+            System.out.println(value);
+            if (value == 20) {
+                list.remove(value); // Structural modification
             }
-            System.out.println(num);
         }
-        System.out.println("After delete element: "+list);
-
-        */
     }
 }
