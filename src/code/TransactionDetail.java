@@ -1,4 +1,4 @@
-package interview;
+package code;
 
 import java.util.*;
 import java.util.stream.Collectors;
