@@ -48,7 +48,5 @@ public class InvoiceDetails {
 // (breaking ties by vendor ascending; safely handle null list, topN <= 0, null elements, null/blank vendor, and non-finite/negative amounts).
 
 // Expected [VENDOR_C, VENDOR_A]
-
-
      }
 }

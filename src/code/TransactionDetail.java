@@ -8,7 +8,6 @@ class Transaction {
     String userId;
     int amount;
     String type;
-
     Transaction(String transactionId, String userId, int amount, String type) {
         this.transactionId = transactionId;
         this.userId = userId;
@@ -16,7 +15,6 @@ class Transaction {
         this.type = type;
     }
 }
-
 public class TransactionDetail {
     static void main(String[] args) {
         List<Transaction> transactions = Arrays.asList(
